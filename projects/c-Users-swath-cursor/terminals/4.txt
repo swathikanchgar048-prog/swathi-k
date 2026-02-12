@@ -1,0 +1,20 @@
+---
+pid: 11584
+cwd: |
+  C:\Users\swath\.cursor
+---
+PS C:\Users\swath\.cursor> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   ai-tracking/ai-code-tracking.db
+        modified:   projects/c-Users-swath-cursor/agent-transcripts/731fe458-4a15-4e31-a171-230857b6f42c.txt
+        modified:   projects/c-Users-swath-cursor/terminals/2.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\swath\.cursor> git init
+Reinitialized existing Git repository in C:/Users/swath/.cursor/.git/
+PS C:\Users\swath\.cursor> git add .

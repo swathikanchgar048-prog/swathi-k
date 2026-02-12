@@ -17,3 +17,248 @@ At line:1 char:1
 PS C:\Users\swath\.cursor> git init
 Initialized empty Git repository in C:/Users/swath/.cursor/.git/
 PS C:\Users\swath\.cursor> git add .
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'apps/web/next.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'apps/web/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'apps/web/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'apps/worker/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'apps/worker/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'argv.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docker-compose.local.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'infra/scripts/down-local.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'infra/scripts/reset-local.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'infra/scripts/up-local.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/ai-gateway/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/config/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/db/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/events/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/modules/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/shared/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pnpm-workspace.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/C-Users-swath-AppData-Local-Temp-26237e9d-6ace-4265-8db1-377badc67b64/mcps/cursor-ide-browser/INSTRUCTIONS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/C-Users-swath-AppData-Local-Temp-26237e9d-6ace-4265-8db1-377badc67b64/mcps/cursor-ide-browser/SERVER_METADATA.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/c-Users-swath-cursor/agent-transcripts/731fe458-4a15-4e31-a171-230857b6f42c.txt', LF will be replaced by CRLF the next time Git touches it  
+warning: in the working copy of 'projects/c-Users-swath-cursor/mcps/cursor-ide-browser/INSTRUCTIONS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/c-Users-swath-cursor/mcps/cursor-ide-browser/SERVER_METADATA.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/c-Users-swath-cursor/terminals/1.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/c-Users-swath-cursor/terminals/2.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'skills-cursor/create-rule/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'skills-cursor/create-skill/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'skills-cursor/create-subagent/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'skills-cursor/migrate-to-skills/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'skills-cursor/update-cursor-settings/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'turbo.json', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\swath\.cursor> git commit -m "first commit"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'swath@Swathi.(none)')
+PS C:\Users\swath\.cursor> git config --global user.name "swathi k"
+PS C:\Users\swath\.cursor> git config --global user.email "swathik.ece.rymec@gmail.com"
+PS C:\Users\swath\.cursor> git commit -m "first commit"
+[master (root-commit) 81ec5ac] first commit
+ 82 files changed, 3474 insertions(+)
+ create mode 100644 .env.example
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 ai-tracking/ai-code-tracking.db
+ create mode 100644 apps/web/next.config.ts
+ create mode 100644 apps/web/package.json
+ create mode 100644 apps/web/src/app/(auth)/.gitkeep
+ create mode 100644 apps/web/src/app/(dashboard)/.gitkeep
+ create mode 100644 apps/web/src/app/api/v1/.gitkeep
+ create mode 100644 apps/web/src/app/page.tsx
+ create mode 100644 apps/web/src/components/ui/index.ts
+ create mode 100644 apps/web/src/features/analytics/index.ts
+ create mode 100644 apps/web/src/features/auth-profile/index.ts
+ create mode 100644 apps/web/src/features/job-tracker/index.ts
+ create mode 100644 apps/web/src/features/notifications/index.ts
+ create mode 100644 apps/web/src/features/readiness/index.ts
+ create mode 100644 apps/web/src/features/resume/index.ts
+ create mode 100644 apps/web/src/lib/index.ts
+ create mode 100644 apps/web/tests/e2e/.gitkeep
+ create mode 100644 apps/web/tests/integration/.gitkeep
+ create mode 100644 apps/web/tests/unit/.gitkeep
+ create mode 100644 apps/web/tsconfig.json
+ create mode 100644 apps/worker/package.json
+ create mode 100644 apps/worker/src/main.ts
+ create mode 100644 apps/worker/tests/integration/.gitkeep
+ create mode 100644 apps/worker/tests/unit/.gitkeep
+ create mode 100644 apps/worker/tsconfig.json
+ create mode 100644 argv.json
+ create mode 100644 docker-compose.local.yml
+ create mode 100644 extensions/extensions.json
+ create mode 100644 infra/docker/mailpit/.gitkeep
+ create mode 100644 infra/docker/postgres/init.sql
+ create mode 100644 infra/docker/redis/.gitkeep
+ create mode 100644 infra/scripts/down-local.sh
+ create mode 100644 infra/scripts/reset-local.sh
+ create mode 100644 infra/scripts/up-local.sh
+ create mode 100644 package.json
+ create mode 100644 packages/ai-gateway/package.json
+ create mode 100644 packages/ai-gateway/src/cache/prompt-cache.ts
+ create mode 100644 packages/ai-gateway/src/fallback/rule-based.ts
+ create mode 100644 packages/ai-gateway/src/fallback/templates.ts
+ create mode 100644 packages/ai-gateway/src/index.ts
+ create mode 100644 packages/ai-gateway/src/model-router.ts
+ create mode 100644 packages/ai-gateway/src/prompt-templates/.gitkeep
+ create mode 100644 packages/ai-gateway/src/providers/groq.free.ts
+ create mode 100644 packages/ai-gateway/src/providers/huggingface.ts
+ create mode 100644 packages/ai-gateway/src/providers/openrouter.free.ts
+ create mode 100644 packages/config/package.json
+ create mode 100644 packages/config/src/env.ts
+ create mode 100644 packages/config/src/feature-flags.ts
+ create mode 100644 packages/config/src/security.ts
+ create mode 100644 packages/db/package.json
+ create mode 100644 packages/db/prisma/migrations/.gitkeep
+ create mode 100644 packages/db/prisma/schema.prisma
+ create mode 100644 packages/db/src/client.ts
+ create mode 100644 packages/db/src/repositories/.gitkeep
+ create mode 100644 packages/events/package.json
+ create mode 100644 packages/events/src/event-types.ts
+ create mode 100644 packages/events/src/outbox.ts
+ create mode 100644 packages/events/src/publishers/.gitkeep
+ create mode 100644 packages/modules/package.json
+ create mode 100644 packages/shared/package.json
+ create mode 100644 packages/shared/src/errors/index.ts
+ create mode 100644 packages/shared/src/logger/index.ts
+ create mode 100644 packages/shared/src/types/index.ts
+ create mode 100644 packages/shared/src/utils/index.ts
+ create mode 100644 packages/shared/src/validators/index.ts
+ create mode 100644 pnpm-workspace.yaml
+ create mode 100644 projects/C-Users-swath-AppData-Local-Temp-26237e9d-6ace-4265-8db1-377badc67b64/mcps/cursor-ide-browser/INSTRUCTIONS.md
+ create mode 100644 projects/C-Users-swath-AppData-Local-Temp-26237e9d-6ace-4265-8db1-377badc67b64/mcps/cursor-ide-browser/SERVER_METADATA.json
+ create mode 100644 projects/c-Users-swath-cursor/agent-transcripts/731fe458-4a15-4e31-a171-230857b6f42c.txt
+ create mode 100644 projects/c-Users-swath-cursor/mcps/cursor-ide-browser/INSTRUCTIONS.md  
+ create mode 100644 projects/c-Users-swath-cursor/mcps/cursor-ide-browser/SERVER_METADATA.json
+ create mode 100644 projects/c-Users-swath-cursor/terminals/1.txt
+ create mode 100644 projects/c-Users-swath-cursor/terminals/2.txt
+ create mode 100644 skills-cursor/create-rule/SKILL.md
+ create mode 100644 skills-cursor/create-skill/SKILL.md
+ create mode 100644 skills-cursor/create-subagent/SKILL.md
+ create mode 100644 skills-cursor/migrate-to-skills/SKILL.md
+ create mode 100644 skills-cursor/update-cursor-settings/SKILL.md
+ create mode 100644 tsconfig.json
+ create mode 100644 turbo.json
+PS C:\Users\swath\.cursor> git remote add origin
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+PS C:\Users\swath\.cursor> https://github.com/swathikanchgar048-prog/swathi-k.git
+https://github.com/swathikanchgar048-prog/swathi-k.git : The term 
+'https://github.com/swathikanchgar048-prog/swathi-k.git' is not recognized as the name of  
+a cmdlet, function, script file, or operable program. Check the spelling of the name, or   
+if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ https://github.com/swathikanchgar048-prog/swathi-k.git
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (https://github....og/swathi-k.git:String)   
+   [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\swath\.cursor> git remote add origin
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+PS C:\Users\swath\.cursor> https://github.com/swathikanchgar048-prog/swathi-k.git
+https://github.com/swathikanchgar048-prog/swathi-k.git : The term
+'https://github.com/swathikanchgar048-prog/swathi-k.git' is not recognized as the name of  
+a cmdlet, function, script file, or operable program. Check the spelling of the name, or   
+if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ https://github.com/swathikanchgar048-prog/swathi-k.git
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (https://github....og/swathi-k.git:String)   
+   [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\swath\.cursor> git remote add origin https://github.com/swathikanchgara048-prog/swathi-k.git
+PS C:\Users\swath\.cursor> git branch -M main
+PS C:\Users\swath\.cursor> git push -u origin main
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/swathikanchgara048-prog/swathi-k.git/' not found
+PS C:\Users\swath\.cursor> get remote -v
+get : The term 'get' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that   
+the path is correct and try again.
+At line:1 char:1
++ get remote -v
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (get:String) [], CommandNotFoundException    
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\swath\.cursor> git remote -v
+origin  https://github.com/swathikanchgara048-prog/swathi-k.git (fetch)
+origin  https://github.com/swathikanchgara048-prog/swathi-k.git (push)
+PS C:\Users\swath\.cursor> git branch -M main
+PS C:\Users\swath\.cursor> git push -u origin main
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/swathikanchgara048-prog/swathi-k.git/' not found
+PS C:\Users\swath\.cursor> git branch -M main
+PS C:\Users\swath\.cursor> git push -u origin main
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/swathikanchgara048-prog/swathi-k.git/' not found
+PS C:\Users\swath\.cursor> git remote set-url origin https://github.com/swathikanchgar048-prog/swathi-k.git
+PS C:\Users\swath\.cursor> git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 86, done.
+Counting objects: 100% (86/86), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (66/66), done.
+Writing objects: 100% (86/86), 38.23 KiB | 711.00 KiB/s, done.
+Total 86 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), done.
+To https://github.com/swathikanchgar048-prog/swathi-k.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\swath\.cursor> git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Disable this message with "git config set advice.addEmptyPathspec false"
+PS C:\Users\swath\.cursor> git commit -m "your message"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   ai-tracking/ai-code-tracking.db
+        modified:   projects/c-Users-swath-cursor/agent-transcripts/731fe458-4a15-4e31-a171-230857b6f42c.txt
+        modified:   projects/c-Users-swath-cursor/terminals/2.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\swath\.cursor>
