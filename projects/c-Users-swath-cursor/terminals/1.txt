@@ -1,0 +1,49 @@
+---
+pid: 1692
+cwd: |
+  C:\Users\swath\.cursor
+---
+PS C:\Users\swath\.cursor> git init
+git : The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and 
+try again.
+At line:1 char:1
++ git init
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\swath\.cursor> Git init
+Git : The term 'Git' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and     
+try again.
+At line:1 char:1
++ Git init
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (Git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\swath\.cursor> git.ini
+git.ini : The term 'git.ini' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and     
+try again.
+At line:1 char:1
++ git.ini
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (git.ini:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\swath\.cursor> git.init
+git.init : The term 'git.init' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that the path is        
+correct and try again.
+At line:1 char:1
++ git.init
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (git.init:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\swath\.cursor>
+ *  History restored 
+
+PS C:\Users\swath\.cursor>

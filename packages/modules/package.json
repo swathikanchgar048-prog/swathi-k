@@ -1,0 +1,9 @@
+﻿{
+  "name": "@kodnestcareers/modules",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo build modules",
+    "test": "echo no tests yet"
+  }
+}

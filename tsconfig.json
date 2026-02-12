@@ -1,0 +1,23 @@
+﻿{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@web/*": ["apps/web/src/*"],
+      "@worker/*": ["apps/worker/src/*"],
+      "@db/*": ["packages/db/src/*"],
+      "@modules/*": ["packages/modules/*/src/*"],
+      "@ai-gateway/*": ["packages/ai-gateway/src/*"],
+      "@events/*": ["packages/events/src/*"],
+      "@shared/*": ["packages/shared/src/*"],
+      "@config/*": ["packages/config/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "build"]
+}

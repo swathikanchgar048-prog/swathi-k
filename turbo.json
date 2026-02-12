@@ -1,0 +1,15 @@
+﻿{
+  "$schema": "https://turbo.build/schema.json",
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", "build/**", ".next/**"]
+    },
+    "lint": {},
+    "test": {},
+    "test:unit": {},
+    "test:integration": {},
+    "test:e2e": {},
+    "format": {}
+  }
+}

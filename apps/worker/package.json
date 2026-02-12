@@ -1,0 +1,11 @@
+﻿{
+  "name": "@kodnestcareers/worker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node dist/main.js",
+    "start": "node dist/main.js",
+    "build": "echo build worker",
+    "test": "echo no tests yet"
+  }
+}

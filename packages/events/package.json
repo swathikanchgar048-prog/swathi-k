@@ -1,0 +1,10 @@
+﻿{
+  "name": "@kodnestcareers/events",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/outbox.ts",
+  "scripts": {
+    "build": "echo build events",
+    "test": "echo no tests yet"
+  }
+}

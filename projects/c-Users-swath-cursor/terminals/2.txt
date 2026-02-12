@@ -1,0 +1,19 @@
+---
+pid: 15232
+cwd: |
+  C:\Users\swath\.cursor
+---
+PS C:\Users\swath\.cursor> git.init
+git.init : The term 'git.init' is not recognized as the name of a cmdlet, function, 
+script file, or operable program. Check the spelling of the name, or if a path was 
+included, verify that the path is correct and try again.
+At line:1 char:1
++ git.init
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (git.init:String) [], CommandNotFoundExcept 
+   ion
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\swath\.cursor> git init
+Initialized empty Git repository in C:/Users/swath/.cursor/.git/
+PS C:\Users\swath\.cursor> git add .

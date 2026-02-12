@@ -1,0 +1,10 @@
+﻿{
+  "name": "@kodnestcareers/config",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/env.ts",
+  "scripts": {
+    "build": "echo build config",
+    "test": "echo no tests yet"
+  }
+}

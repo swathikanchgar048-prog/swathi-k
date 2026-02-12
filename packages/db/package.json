@@ -1,0 +1,10 @@
+﻿{
+  "name": "@kodnestcareers/db",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/client.ts",
+  "scripts": {
+    "build": "echo build db",
+    "test": "echo no tests yet"
+  }
+}
